@@ -1,7 +1,7 @@
 export default function Home() {
   return (
     <main className="min-h-screen p-8">
-      <h1 className="text-4xl font-bold">My Dev Journey</h1>
+      <h1 className="text-4xl font-bold">I am Kaushik building my first web app</h1>
 
       <button className="mt-6 rounded-lg bg-black px-4 py-2 text-white">
         Click me
